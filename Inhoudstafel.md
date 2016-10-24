@@ -1,10 +1,13 @@
 # Inhoudstafel
 
-1. Bedoeling
-2. Benodigdheden
+1. [Bedoeling](https://github.com/WouterSerryn/Blackjack/wiki/Bedoeling)
+2. [Benodigdheden](https://github.com/WouterSerryn/Blackjack/wiki/Benodigdheden)
      1. Must-haves
      2. Nice-to-haves
      3. Cannot-haves
-3. Milestones
-4. Taakverdeling
+3. [Milestones](https://github.com/WouterSerryn/Blackjack/wiki/Milestones)
+4. Diagrams
+     1. [Classdiagram](https://github.com/WouterSerryn/Blackjack/wiki/Classdiagram)
+     2. [Sequences](https://github.com/WouterSerryn/Blackjack/wiki/Sequences)
+5. [Taakverdeling](https://github.com/WouterSerryn/Blackjack/wiki/Taakverdeling)
 
