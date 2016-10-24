@@ -2,10 +2,10 @@
 
 ### Inlogsysteem
 * Hoofdgebruiker heeft een wachtwoord
-+ Kan wachtwoord wijzigen
-+ Moet kunnen inloggen/uitloggen
+     + Kan wachtwoord wijzigen
+     + Moet kunnen inloggen/uitloggen
 * Gewone gebruiker heeft geen wachtwoord
-+ Kan niet in- en uitloggen
+     + Kan niet in- en uitloggen
 
 ### Gebruikerssysteem
 * Hoofdgebruiker kan accounts aanmaken/verwijderen/weergeven/wijzigen
@@ -14,14 +14,14 @@
 
 ### Spelsysteem
 * Spel starten
-+ Spelers kiezen
+     + Spelers kiezen
 * Spel spelen
-+ Inzet ingeven
-+ Kaarten worden verdeeld
-+ Hit of Stand
+     + Inzet ingeven
+     + Kaarten worden verdeeld
+     + Hit of Stand
 * Spel beëindigen 
-+ Weergeven welke spelers gewonnen/verloren hebben
-+ Gegevens uploaden
+     + Weergeven welke spelers gewonnen/verloren hebben
+     + Gegevens uploaden
 
 ### Historiek
 * Geschiedenis opvragen
