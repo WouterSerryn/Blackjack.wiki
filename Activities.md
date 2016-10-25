@@ -2,7 +2,13 @@
 
 ## Inlogsysteem
 
+In deze milestone kan een hoofdgebruiker zich in- en uitloggen.
+* Inloggen
 
+![Inloggen](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Activity_Login.png)
+* Uitloggen
+
+![Uitloggen](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Activity_Logout.png)
 
 ## Gebruikerssysteem
 
@@ -26,6 +32,13 @@ Een gewone gebruiker kan hier enkel zijn icoon aanpassen:
 
 ## Spelsysteem
 
+In deze milestone wordt het spel gestart, gespeeld en geëvalueerd.
+* Spel starten
+
+![SpelStarten](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Activity_StartSpel.png)
+* Spel evalueren
+
+![SpelEvanlueren](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Activity_EvalueerSpel.png)
 ## Historiek
 
 In deze milestone kan wordt de historiek weggeschreven naar de databank en kan de historiek door de hoofdgebruiker opgevraagd worden.
