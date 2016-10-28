@@ -1,3 +1,2 @@
 # ERD van de BlackJack-applicatie
 
-![ERD](https://github.com/WouterSerryn/Blackjack/blob/master/Images/ERD_blackjack.png)
