@@ -27,3 +27,4 @@
           + ERD
           + Sequences
           + Use Cases : SpelStarten, SpelSpelen
+          + Wireframes (in samenspraak met Chayenne)
