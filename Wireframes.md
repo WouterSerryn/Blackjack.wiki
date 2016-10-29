@@ -14,7 +14,7 @@
 
 * Spelers selecteren
 
-![SelectPlayers](https://github.com/WouterSerryn/Blackjack/blob/master/Images/wireframe/2_SelectPlayers.png)
+![SelectPlayers](https://github.com/WouterSerryn/Blackjack/blob/master/Images/wireframe/2_SelectPlayers_2.png)
 
 * Inzet ingeven
 
