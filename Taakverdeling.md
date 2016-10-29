@@ -3,26 +3,27 @@
 
 * Chayenne: 
      + Model spelsysteem
+     + Loginsysteem
      + Gebruikerssysteem
      + Historiek
      + Diagrammen:
-          + Activity : GebruikerToevoegen, GebruikerVerwijderen, GebruikerWeergeven, GebruikerAanpassen, IcoonAanpassen, HistoriekBekijken, HistoriekWegschrijven
+          + Activity : GebruikerToevoegen, GebruikerVerwijderen, GebruikerWeergeven, GebruikerAanpassen, IcoonAanpassen, HistoriekBekijken, HistoriekWegschrijven, Login, Logout
           + Classdiagram
           + Deploymentdiagram
           + ERD
           + Sequences
-          + Use Cases: Accountbeheer, Historiek
+          + Use Cases: Autorisatie, Accountbeheer, Historiek
 
 ***
 
 * Wouter
-     + Inlogsysteem
-     + Spelsysteem
+     + Spelconfiguratie (Spelers selecteren, Inzet ingeven)
+     + Spelsysteem (Volledig spel, opnieuw spelen?)
      + CSS
      + Diagrammen:
-          + Activity : StartSpel, Evalueer, Login, Logout
+          + Activity : StartSpel, EvalueerSpel
           + Classdiagram
           + Deploymentdiagram
           + ERD
           + Sequences
-          + Use Cases : Autorisatie, SpelStarten, SpelSpelen
+          + Use Cases : SpelStarten, SpelSpelen
