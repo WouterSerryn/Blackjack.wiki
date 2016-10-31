@@ -11,7 +11,7 @@
      2. [Sequences](https://github.com/WouterSerryn/Blackjack/wiki/Sequences)
      3. [Activity diagrammen](https://github.com/WouterSerryn/Blackjack/wiki/Activities)
      4. [Use Case diagrammen](https://github.com/WouterSerryn/Blackjack/wiki/usecases)
-     5. [Deployment Diagrammen](https://github.com/WouterSerryn/Blackjack/wiki/Deployment)
+     5. [Deployment Diagram](https://github.com/WouterSerryn/Blackjack/wiki/Deployment)
      6. [ERD](https://github.com/WouterSerryn/Blackjack/wiki/ERD)
 5. [Wireframes](https://github.com/WouterSerryn/Blackjack/wiki/Wireframes)
 6. [Taakverdeling](https://github.com/WouterSerryn/Blackjack/wiki/Taakverdeling)
