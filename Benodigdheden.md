@@ -37,9 +37,9 @@ Benodigdheden BlackJack-applicatie
      + Instructies: ? met pop-up met uitleg
      + Meerdere functies (assurance, split...)
      + Hints
-* **Cannot have**
-     + Animatie, geluid?
+     + Animatie, geluid
      + Tijdslimiet op hit en stand
+* **Cannot have**
      + Online access
      + Wisselen van plaats tijdens spel
      + Meerdere thema’s
