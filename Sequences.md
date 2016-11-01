@@ -18,4 +18,4 @@
 
 ### Hand
 
-### [Services](https://github.com/WouterSerryn/Blackjack/wiki/Sequences-Services)
+### [Services](https://github.com/WouterSerryn/Blackjack/wiki/Sequences-van-de-Services)
