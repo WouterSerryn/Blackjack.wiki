@@ -6,7 +6,7 @@
 
 * Accountbeheer (hoofdgebruiker) en icoon wijzigen (gewone gebruiker)
 
-![accountbeheer](https://github.com/WouterSerryn/Blackjack/blob/master/Images/UseCases/UseCase_Accountbeheer.png)
+![accountbeheer](https://github.com/WouterSerryn/Blackjack/blob/master/Images/UseCases/UseCase_AccountManagement.png)
 
 * Spel configureren (gewone gebruiker)
 
