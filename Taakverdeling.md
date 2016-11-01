@@ -11,7 +11,7 @@
           + Classdiagram
           + Deploymentdiagram
           + ERD
-          + Sequences
+          + Sequences: User, Headuser, Icon, History, Services
           + Use Cases: Autorisatie, Accountbeheer, Historiek
 
 ***
@@ -25,6 +25,6 @@
           + Classdiagram
           + Deploymentdiagram
           + ERD
-          + Sequences
+          + Sequences: Game, Card, Hand, Deck, Dealer
           + Use Cases : SpelStarten, SpelSpelen
           + Wireframes (in samenspraak met Chayenne)
