@@ -7,7 +7,7 @@ getHeadUser()
 
 isAuthenticatedHeaduser()
 
-![](https://github.com/WouterSerryn/Blackjack/blob/mster/Images/last sequence diagrams/HeaduserService/Sequence_Headuser_isAuthenticatedHeaduser.png)
+![](https://github.com/WouterSerryn/Blackjack/tree/master/Images/last%20sequence%20diagrams/HeaduserService/Sequence_Headuser_isAuthenticatedHeaduser.png)
 editPassword()
 
 ![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_Headuser_editPassword().png)
