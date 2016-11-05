@@ -78,3 +78,9 @@ getHistoryByUser()
 getHistoryByDate()
 
 ![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_getHistoryByDate().png)
+
+### GameService
+
+addGame()
+
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/last%20sequence%20diagrams/GameService/Sequence_GameService/addGame.png)
