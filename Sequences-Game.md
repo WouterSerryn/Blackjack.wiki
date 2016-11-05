@@ -43,3 +43,7 @@
 ### setPlayerList
 
 ![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/new%20sequence%20diagrams/Game/Sequence_Game_setPlayerList.png)
+
+### dealerPlay
+
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/last%20sequence%20diagrams/Game/Sequence_Game_dealerPlay.png)
