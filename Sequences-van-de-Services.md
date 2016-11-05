@@ -69,7 +69,7 @@ addHistory()
 
 getHistoryByUser()
 
-![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_getHistoryByDate().png)
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_getHistoryByUser().png)
 
 getHistoryByDate()
 
