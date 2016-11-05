@@ -66,3 +66,11 @@ getAllHistory()
 addHistory()
 
 ![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_HistoryService_addHistory().png)
+
+getHistoryByUser()
+
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_getHistoryByDate().png)
+
+getHistoryByDate()
+
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_getHistoryByDate().png)
