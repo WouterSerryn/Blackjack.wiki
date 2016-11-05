@@ -51,11 +51,11 @@ addIcon()
 
 getIconByName()
 
-![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/last%2520sequence%2520diagrams/Sequence_HistoryService_getIconByName().png)
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/last%2520sequence%2520diagrams/Sequence_IconService_getIconByName().png)
 
 getIconIdByIconName()
 
-![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/last%2520sequence%2520diagrams/Sequence_HistoryService_getIdByIconName().png)
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/last%2520sequence%2520diagrams/Sequence_IconService_getIdByIconName().png)
 
 getIcons()
 
