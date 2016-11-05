@@ -69,15 +69,15 @@ getAllHistory()
 
 addHistory()
 
-![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_HistoryService_addHistory().png)
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/last%20sequence%20diagrams/HistoryService/Sequence_HistoryService_addHistory.png)
 
 getHistoryByUser()
 
-![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_getHistoryByUser().png)
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/last%20sequence%20diagrams/HistoryService/Sequence_HistoryService_getHistoryByUser.png)
 
 getHistoryByDate()
 
-![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_getHistoryByDate().png)
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/last%20sequence%20diagrams/HistoryService/Sequence_HistoryService_getHistoryByDate.png)
 
 ### GameService
 
