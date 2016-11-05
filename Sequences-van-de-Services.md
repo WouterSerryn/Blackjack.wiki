@@ -83,4 +83,4 @@ getHistoryByDate()
 
 addGame()
 
-![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/last%20sequence%20diagrams/GameService/Sequence_GameService/addGame.png)
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/last%20sequence%20diagrams/GameService/Sequence_GameService_addGame.png)
