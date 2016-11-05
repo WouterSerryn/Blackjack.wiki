@@ -55,7 +55,7 @@ getIconByName()
 
 getIconIdByIconName()
 
-![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_IconService_getIconIdByIconName().png)
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_IconService_getIdByIconName().png)
 
 getIcons()
 
