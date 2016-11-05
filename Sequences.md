@@ -1,10 +1,10 @@
 # Sequences van de Blackjack-applicatie
 
-### Game
+### [Game] (https://github.com/WouterSerryn/Blackjack/wiki/Sequences-Game)
 
-### Card
+### [Card] (https://github.com/WouterSerryn/Blackjack/wiki/Sequences-Card)
 
-### Deck
+### [Deck] (https://github.com/WouterSerryn/Blackjack/wiki/Sequences-Deck)
 
 ### [User](https://github.com/WouterSerryn/Blackjack/wiki/Sequences-User)
 
@@ -14,8 +14,8 @@
 
 ### [History](https://github.com/WouterSerryn/Blackjack/wiki/Sequences-History)
 
-### Dealer
+### [Dealer] (https://github.com/WouterSerryn/Blackjack/wiki/Sequences-Dealer)
 
-### Hand
+### [Hand] (https://github.com/WouterSerryn/Blackjack/wiki/Sequences-Hand)
 
 ### [Services](https://github.com/WouterSerryn/Blackjack/wiki/Sequences-van-de-Services)
