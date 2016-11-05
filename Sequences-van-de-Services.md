@@ -3,7 +3,7 @@
 ### HeaduserService
 getHeadUser()
 
-![](https://github.com/WouterSerryn/Blackjack/tree/master/Images/new%2520sequence%2520diagrams)
+![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/new%2520sequence%2520diagrams/Sequence_getHeadUser2.png)
 
 isAuthenticatedHeaduser()
 
