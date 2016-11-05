@@ -5,9 +5,9 @@ getHeadUser()
 
 ![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_HeaduserService_getHeaduser().png)
 
-isAuthenticatedUser()
+isAuthenticatedHeaduser()
 
-![](https://github.com/WouterSerryn/Blackjack/blob/mster/Images/last sequence diagrams/HeaduserService/Sequence_Headuser_isAuthenticatedUser.png)
+![](https://github.com/WouterSerryn/Blackjack/blob/mster/Images/last sequence diagrams/HeaduserService/Sequence_Headuser_isAuthenticatedHeaduser.png)
 editPassword()
 
 ![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_Headuser_editPassword().png)
