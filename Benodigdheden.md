@@ -18,7 +18,6 @@
      + Actergrond = tafel, kaarten = images
      + Github
      + Tegenwijzerszin
-     + Nederlandstalig
      + Bij start nieuw spel aantal spelers selecteren (1-4)
      + Speler kunnen selecteren
      + Speler toevoegen op aparte pagina (door hoofdgebruiker)
