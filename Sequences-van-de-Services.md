@@ -5,7 +5,7 @@ getHeadUser()
 
 ![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/new%2520sequence%2520diagrams/Sequence_getHeadUser2.png)
 
-De methode getHeadUser() uit de class HeadUserService roept de methode getHeadUser() van HeaduserDAO op. De methode uit de DAO vraagt alle Headusers uit de database op en geeft een ResultSet terug. Om deze ResultSet om te zetten in een Headuser-object wordt deze geconverteerd d.m.v. de Conversion class (ConvertResultSetToHeadUser). De waarden uit de ResultSet worden in variabelen gestopt die dan uiteindelijk meegegeven worden in de constructor van Icon en Headuser om er opnieuw objecten van te maken.
+Haalt de gegevens van headuser op uit de database en maakt er een object van.
 
 isAuthenticatedHeaduser()
 
@@ -17,7 +17,7 @@ editPassword()
 
 ![](https://github.com/WouterSerryn/Blackjack/blob/master/Images/Services/Sequence_Headuser_editPassword().png)
 
-De methode editPassword() uit de class HeadUserService roept de methode editPassword() van HeaduserDAO op. Als parameter wordt een String password meegegeven om het wachtwoord die in de database zit te overschrijven met het nieuwe (meegegeven) wachtwoord.
+Wijzigt het wachtwoord van de headuser in de database.
 
 ### UserService
 
