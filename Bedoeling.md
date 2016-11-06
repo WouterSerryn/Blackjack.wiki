@@ -1,7 +1,7 @@
 # Bedoeling van de Blackjack-game
 
 De applicatie bestaat uit een startmenu waar de hoofdgebruiker kan inloggen. Indien de hoofdgebruiker zich aanmeldt, krijgt hij via een keuzemenu verschillende opties: accountbeheer, wachtwoord wijzigen, historiek bekijken of afmelden.
-Op het tabblad accountbeheer krijgt de hoofdgebruiker een overzicht van alle gebruiekrs, kan hij een gebruiker toevoegen, verwijderen of bewerken (credits toevoegen).
+Op het tabblad accountbeheer krijgt de hoofdgebruiker een overzicht van alle gebruikers, kan hij een gebruiker toevoegen, verwijderen of bewerken (credits toevoegen).
 Op het tabblad historiek krijgt hij een overzicht van alle gespeelde games. Hij ziet dus welke datum er gespeeld werd, hoeveel er ingezet werd en wie de winnaar(s) of verliezer(s) was.
 
 Indien een gewone speler de web-applicatie opent, krijgt hij de startpagina te zien, waar hij/zij kan verder klikken naar de spelerselectie-pagina. Hier kan een speler zijn/haar profiel selecteren en de keuze maken om alleen of met meerdere (1 tot 4) spelers te spelen. Alle spelers nemen het op tegen de dealer.
